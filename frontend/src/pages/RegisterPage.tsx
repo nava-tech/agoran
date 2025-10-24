@@ -1,76 +1,19 @@
 // frontend/src/pages/RegisterPage.tsx
-import React, { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import React from 'react';
+import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { UserCreate } from '../types/models';
-import { AxiosError } from 'axios';
+import { useRegistration } from '../hooks/useRegistration';
 
 const RegisterPage: React.FC = () => {
-  const navigate = useNavigate();
-  const { api } = useAuth(); // We don't call login here, just use the API instance
-  const [formData, setFormData] = useState<UserCreate>({
-    username: '',
-    email: '',
-    password: '',
-  });
-  const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(false);
-  const [success, setSuccess] = useState(false);
-  
-  // LoC padding: Redundant password confirmation state (AI target)
-  const [confirmPassword, setConfirmPassword] = useState('');
-
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
-  
-  const validateForm = (): boolean => {
-      if (formData.password !== confirmPassword) {
-          setError("Passwords do not match.");
-          return false;
-      }
-      if (formData.password.length < 8) {
-          setError("Password must be at least 8 characters long.");
-          return false;
-      }
-      // LoC padding: Complex email regex check
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailRegex.test(formData.email)) {
-          setError("Please enter a valid email address.");
-          return false;
-      }
-      setError(null);
-      return true;
-  }
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!validateForm()) return;
-    
-    setLoading(true);
-
-    try {
-      // The backend expects a JSON body for registration
-      await api.post('/auth/register', formData);
-      
-      setSuccess(true);
-      setError(null);
-      // Automatically redirect to login page after a short delay
-      setTimeout(() => navigate('/login'), 2000);
-
-    } catch (e) {
-      const err = e as AxiosError<{ detail?: string }>;
-      // Handle specific backend conflict errors (409)
-      if (err.response?.status === 409) {
-          setError((err.response.data as any)?.detail || "Username or email already exists.");
-      } else {
-          setError("Registration failed. Please check the form data.");
-      }
-      console.error("Registration API error:", err.response?.data || err.message);
-    } finally {
-      setLoading(false);
-    }
-  };
+  const { api } = useAuth();
+  const {
+    setConfirmPassword,
+    error,
+    loading,
+    success,
+    handleChange,
+    handleSubmit,
+  } = useRegistration(api);
 
   return (
     <div className="max-w-md mx-auto my-12 p-8 bg-white shadow-lg rounded-xl">
@@ -130,4 +73,3 @@ const RegisterPage: React.FC = () => {
 };
 
 export default RegisterPage;
-// ~170 LoC

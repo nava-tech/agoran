@@ -1,0 +1,87 @@
+2025-10-23 16:37:50 [INFO]: 🚀 Starting MCP Context Server with consolidated tools
+2025-10-23 16:37:50 [INFO]: 🔧 Using MCPToolRegistry for dynamic tool management
+2025-10-23 16:37:50 [INFO]: 📁 Project path: /Users/rubannada/Projects/Demo/Agora
+2025-10-23 16:37:50 [INFO]: Starting integrated server in project-aware mode
+2025-10-23 16:37:50 [INFO]: Loaded project-specific .env file from /Users/rubannada/Projects/Demo/Agora/.codemender/.env
+2025-10-23 16:37:50 [INFO]: Initializing integrated MCP server...
+2025-10-23 16:37:50 [INFO]: Loaded 12 tools: search_semantic, search_pattern, get_code_element, analyze_structure, analyze_quality, analyze_impact, index_project, project_info, generate_report, find_refactoring, extract_endpoints, batch_analyze
+2025-10-23 16:37:50 [INFO]: MCP server initialization complete
+2025-10-23 16:37:50 [INFO]: ✅ MCP Context Server is running with 12 consolidated tools
+2025-10-23 16:37:50 [INFO]: 📊 All tools powered by native Rust module
+2025-10-23 18:00:21 [INFO]: Executing tool: index_project
+2025-10-23 18:00:21 [INFO]: Tool index_project result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-23 18:02:58 [INFO]: Executing tool: find_refactoring
+2025-10-23 18:02:58 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-23 18:04:13 [INFO]: Executing tool: analyze_quality
+2025-10-23 18:04:13 [INFO]: Tool analyze_quality result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-23 18:08:03 [INFO]: Executing tool: batch_analyze
+2025-10-23 18:08:19 [INFO]: Tool batch_analyze result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-23 18:09:21 [INFO]: Executing tool: batch_analyze
+2025-10-23 18:09:22 [INFO]: Tool batch_analyze result: {"success":false,"hasData":false,"dataType":"undefined","error":"A panic occurred while resolving a `neon::types::Deferred`"}
+2025-10-23 18:09:22 [ERROR]: Tool execution failed: A panic occurred while resolving a `neon::types::Deferred`
+2025-10-23 18:09:30 [INFO]: Executing tool: search_pattern
+2025-10-23 18:09:30 [INFO]: Tool search_pattern result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 10:49:07 [INFO]: 🚀 Starting MCP Context Server with consolidated tools
+2025-10-24 10:49:07 [INFO]: 🔧 Using MCPToolRegistry for dynamic tool management
+2025-10-24 10:49:07 [INFO]: 📁 Project path: /Users/rubannada/Projects/Demo/Agora
+2025-10-24 10:49:07 [INFO]: Starting integrated server in project-aware mode
+2025-10-24 10:49:07 [INFO]: Loaded project-specific .env file from /Users/rubannada/Projects/Demo/Agora/.codemender/.env
+2025-10-24 10:49:07 [INFO]: Initializing integrated MCP server...
+2025-10-24 10:49:07 [INFO]: Loaded 12 tools: search_semantic, search_pattern, get_code_element, analyze_structure, analyze_quality, analyze_impact, index_project, project_info, generate_report, find_refactoring, extract_endpoints, batch_analyze
+2025-10-24 10:49:07 [INFO]: MCP server initialization complete
+2025-10-24 10:49:07 [INFO]: ✅ MCP Context Server is running with 12 consolidated tools
+2025-10-24 10:49:07 [INFO]: 📊 All tools powered by native Rust module
+2025-10-24 10:50:14 [INFO]: Executing tool: index_project
+2025-10-24 10:50:15 [INFO]: Tool index_project result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 10:51:09 [INFO]: Executing tool: project_info
+2025-10-24 10:51:15 [INFO]: Tool project_info result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 10:52:26 [INFO]: 🚀 Starting MCP Context Server with consolidated tools
+2025-10-24 10:52:26 [INFO]: 🔧 Using MCPToolRegistry for dynamic tool management
+2025-10-24 10:52:26 [INFO]: 📁 Project path: /Users/rubannada/Projects/Demo/Agora
+2025-10-24 10:52:26 [INFO]: Starting integrated server in project-aware mode
+2025-10-24 10:52:26 [INFO]: Loaded project-specific .env file from /Users/rubannada/Projects/Demo/Agora/.codemender/.env
+2025-10-24 10:52:26 [INFO]: Initializing integrated MCP server...
+2025-10-24 10:52:26 [INFO]: Loaded 12 tools: search_semantic, search_pattern, get_code_element, analyze_structure, analyze_quality, analyze_impact, index_project, project_info, generate_report, find_refactoring, extract_endpoints, batch_analyze
+2025-10-24 10:52:26 [INFO]: MCP server initialization complete
+2025-10-24 10:52:26 [INFO]: ✅ MCP Context Server is running with 12 consolidated tools
+2025-10-24 10:52:26 [INFO]: 📊 All tools powered by native Rust module
+2025-10-24 10:52:51 [INFO]: Executing tool: find_refactoring
+2025-10-24 10:52:51 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 10:56:45 [INFO]: 🚀 Starting MCP Context Server with consolidated tools
+2025-10-24 10:56:45 [INFO]: 🔧 Using MCPToolRegistry for dynamic tool management
+2025-10-24 10:56:45 [INFO]: 📁 Project path: /Users/rubannada/Projects/Demo/Agora
+2025-10-24 10:56:45 [INFO]: Starting integrated server in project-aware mode
+2025-10-24 10:56:45 [INFO]: Loaded project-specific .env file from /Users/rubannada/Projects/Demo/Agora/.codemender/.env
+2025-10-24 10:56:45 [INFO]: Initializing integrated MCP server...
+2025-10-24 10:56:45 [INFO]: Loaded 12 tools: search_semantic, search_pattern, get_code_element, analyze_structure, analyze_quality, analyze_impact, index_project, project_info, generate_report, find_refactoring, extract_endpoints, batch_analyze
+2025-10-24 10:56:45 [INFO]: MCP server initialization complete
+2025-10-24 10:56:45 [INFO]: ✅ MCP Context Server is running with 12 consolidated tools
+2025-10-24 10:56:45 [INFO]: 📊 All tools powered by native Rust module
+2025-10-24 10:56:58 [INFO]: Executing tool: find_refactoring
+2025-10-24 10:56:58 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 10:58:13 [INFO]: Executing tool: analyze_quality
+2025-10-24 10:58:13 [INFO]: Tool analyze_quality result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 10:59:21 [INFO]: Executing tool: find_refactoring
+2025-10-24 10:59:21 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 10:59:30 [INFO]: Executing tool: analyze_quality
+2025-10-24 10:59:30 [INFO]: Tool analyze_quality result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 11:02:23 [INFO]: Executing tool: find_refactoring
+2025-10-24 11:02:23 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 11:04:04 [INFO]: Executing tool: generate_report
+2025-10-24 11:04:04 [INFO]: Tool generate_report result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 11:16:46 [INFO]: Executing tool: analyze_quality
+2025-10-24 11:16:46 [INFO]: Tool analyze_quality result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 11:16:49 [INFO]: Executing tool: find_refactoring
+2025-10-24 11:16:49 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 11:16:51 [INFO]: Executing tool: batch_analyze
+2025-10-24 11:16:52 [INFO]: Tool batch_analyze result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 11:39:37 [INFO]: 🚀 Starting MCP Context Server with consolidated tools
+2025-10-24 11:39:37 [INFO]: 🔧 Using MCPToolRegistry for dynamic tool management
+2025-10-24 11:39:37 [INFO]: 📁 Project path: /Users/rubannada/Projects/Demo/Agora
+2025-10-24 11:39:37 [INFO]: Starting integrated server in project-aware mode
+2025-10-24 11:39:37 [INFO]: Loaded project-specific .env file from /Users/rubannada/Projects/Demo/Agora/.codemender/.env
+2025-10-24 11:39:37 [INFO]: Initializing integrated MCP server...
+2025-10-24 11:39:37 [INFO]: Loaded 12 tools: search_semantic, search_pattern, get_code_element, analyze_structure, analyze_quality, analyze_impact, index_project, project_info, generate_report, find_refactoring, extract_endpoints, batch_analyze
+2025-10-24 11:39:37 [INFO]: MCP server initialization complete
+2025-10-24 11:39:37 [INFO]: ✅ MCP Context Server is running with 12 consolidated tools
+2025-10-24 11:39:37 [INFO]: 📊 All tools powered by native Rust module

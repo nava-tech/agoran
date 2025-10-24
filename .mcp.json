@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "codemender": {
+      "command": "node",
+      "args": [
+        "/usr/local/lib/node_modules/codemender/dist/index.js"
+      ],
+      "env": {
+        "MCP_SERVER": "true",
+        "SERVER_MODE": "project-aware",
+        "ROBERTA_MODEL_PATH": "/Users/rubannada/Projects/roberta-base"
+      }
+    }
+  }
+}
