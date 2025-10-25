@@ -11,3 +11,8 @@ frontend/build/
 c-module/*.so   # The compiled C shared library
 c-module/*.o
 c-module/c_bridge.c  # The generated CFFI file
+# Claude Code configuration
+.claude/
+
+# MCP Context Server data
+.codemender/

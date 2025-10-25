@@ -63,39 +63,77 @@ const HomePage: React.FC = () => {
   }
 
   return (
-    <div className="p-4 w-full">
-      <h1 className="text-3xl font-bold text-gray-900 mb-6">Home Feed</h1>
-      
+    <div className="p-6 w-full max-w-4xl mx-auto">
+      {/* Page Header */}
+      <div className="mb-8">
+        <h1 className="text-4xl font-bold bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent mb-2">
+          Home Feed
+        </h1>
+        <p className="text-neutral-600">Discover what's happening in your community</p>
+      </div>
+
       {/* New Post Form */}
       <div className="mb-8">
         <CreatePostForm onPostCreated={handlePostCreated} />
       </div>
 
-      {/* Error and Loading States */}
-      {error && <div className="p-4 mb-4 text-red-700 bg-red-100 rounded">{error}</div>}
-      
-      {loading && posts.length === 0 && <div className="text-center text-gray-500">Loading your feed...</div>}
-      
+      {/* Error State */}
+      {error && (
+        <div className="p-4 mb-6 bg-gradient-to-r from-danger-50 to-danger-100 border border-danger-200 text-danger-700 rounded-2xl animate-fade-in">
+          <div className="flex items-center space-x-2">
+            <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+              <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clipRule="evenodd" />
+            </svg>
+            <span>{error}</span>
+          </div>
+        </div>
+      )}
+
+      {/* Loading State */}
+      {loading && posts.length === 0 && (
+        <div className="text-center py-12 animate-fade-in">
+          <div className="inline-flex items-center space-x-3 px-6 py-3 bg-white rounded-2xl shadow-soft">
+            <svg className="animate-spin h-5 w-5 text-primary-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+              <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+              <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            <span className="text-neutral-700 font-medium">Loading your feed...</span>
+          </div>
+        </div>
+      )}
+
       {/* Posts List */}
-      <div className="space-y-6">
+      <div className="space-y-4">
         {posts.map(post => (
           <PostItem key={post.id} post={post} />
         ))}
       </div>
-      
-      {/* Load More Button */}
+
+      {/* Load More Section */}
       <div className="mt-8 text-center">
         {hasMore && (
-            <button 
-                onClick={handleLoadMore} 
-                disabled={loading}
-                className="px-6 py-2 bg-blue-500 text-white rounded-lg shadow-md hover:bg-blue-600 disabled:bg-gray-400 transition"
-            >
-                {loading ? 'Loading...' : 'Load More'}
-            </button>
+          <button
+            onClick={handleLoadMore}
+            disabled={loading}
+            className="px-8 py-3 bg-gradient-to-r from-primary-500 to-primary-600 text-white rounded-xl shadow-soft hover:shadow-medium hover:from-primary-600 hover:to-primary-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 font-medium"
+          >
+            {loading ? (
+              <span className="flex items-center space-x-2">
+                <svg className="animate-spin h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                  <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                  <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                <span>Loading...</span>
+              </span>
+            ) : 'Load More Posts'}
+          </button>
         )}
         {!hasMore && posts.length > 0 && (
-            <p className="text-gray-500">You've reached the end of the feed!</p>
+          <div className="flex items-center justify-center space-x-2 text-neutral-500 py-6">
+            <div className="h-px w-16 bg-gradient-to-r from-transparent to-neutral-300"></div>
+            <span className="text-sm">You've reached the end</span>
+            <div className="h-px w-16 bg-gradient-to-l from-transparent to-neutral-300"></div>
+          </div>
         )}
       </div>
     </div>

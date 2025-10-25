@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { PostPublic, PostCreate } from '../../types/models';
 import { useAuth } from '../../context/AuthContext';
 import { AxiosError } from 'axios';
+import { Card, Button } from '../ui';
 
 interface CreatePostFormProps {
   onPostCreated: (post: PostPublic) => void;
@@ -61,37 +62,55 @@ const CreatePostForm: React.FC<CreatePostFormProps> = ({ onPostCreated, parentPo
   const isComment = !!parentPostId;
 
   return (
-    <div className={`bg-white p-4 rounded-xl shadow-lg ${isComment ? 'border border-gray-200' : ''}`}>
-      <h3 className="text-xl font-semibold text-gray-800 mb-3">{isComment ? 'Add a Comment' : 'Create a New Post'}</h3>
-      
-      {error && <div className="p-2 mb-3 text-sm text-red-700 bg-red-100 rounded-lg">{error}</div>}
+    <Card className={`${isComment ? 'border-2 border-neutral-200' : 'bg-gradient-to-br from-white to-neutral-50'}`}>
+      <div className="flex items-center space-x-2 mb-4">
+        <div className="w-1 h-6 bg-gradient-to-b from-primary-500 to-secondary-500 rounded-full"></div>
+        <h3 className="text-xl font-bold text-neutral-900">
+          {isComment ? 'Add a Comment' : 'Create a New Post'}
+        </h3>
+      </div>
+
+      {error && (
+        <div className="p-3 mb-4 bg-gradient-to-r from-danger-50 to-danger-100 border border-danger-200 text-danger-700 rounded-xl animate-fade-in">
+          <div className="flex items-center space-x-2">
+            <svg className="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clipRule="evenodd" />
+            </svg>
+            <span className="text-sm">{error}</span>
+          </div>
+        </div>
+      )}
 
       <form onSubmit={handleSubmit}>
         <textarea
           value={content}
           onChange={(e) => setContent(e.target.value)}
-          placeholder={isComment ? "Write your reply here..." : "What's on your mind? (Max 500 chars)"}
+          placeholder={isComment ? "Write your reply here..." : "What's on your mind?"}
           rows={isComment ? 3 : 5}
           maxLength={MAX_CONTENT_LENGTH}
-          className="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 resize-none text-gray-700"
+          className="w-full p-4 border-2 border-neutral-200 rounded-xl focus:ring-2 focus:ring-primary-300 focus:border-primary-400 resize-none text-neutral-800 placeholder-neutral-400 transition-all duration-200 bg-white hover:border-neutral-300"
         />
-        
-        {/* LoC padding: Complex status bar */}
-        <div className="flex justify-between items-center mt-3">
-          <span className={`text-sm ${remainingChars < 50 ? 'text-red-500' : 'text-gray-500'}`}>
-            {remainingChars} characters remaining
-          </span>
-          
-          <button
+
+        <div className="flex justify-between items-center mt-4">
+          <div className="flex items-center space-x-2">
+            <div className={`w-2 h-2 rounded-full ${remainingChars < 50 ? 'bg-danger-500 animate-pulse' : 'bg-success-500'}`}></div>
+            <span className={`text-sm font-medium ${remainingChars < 50 ? 'text-danger-600' : 'text-neutral-500'}`}>
+              {remainingChars} characters
+            </span>
+          </div>
+
+          <Button
             type="submit"
+            variant={isComment ? 'secondary' : 'primary'}
+            size="md"
             disabled={loading || isPostInvalid}
-            className="px-5 py-2 bg-green-600 text-white rounded-lg shadow-md hover:bg-green-700 disabled:bg-gray-400 font-medium transition"
+            isLoading={loading}
           >
-            {loading ? 'Posting...' : isComment ? 'Submit Reply' : 'Publish Post'}
-          </button>
+            {!loading && (isComment ? 'Submit Reply' : 'Publish Post')}
+          </Button>
         </div>
       </form>
-    </div>
+    </Card>
   );
 };
 

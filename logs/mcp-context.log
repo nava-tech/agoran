@@ -1,0 +1,30 @@
+2025-10-24 22:36:22 [INFO]: 🚀 Starting MCP Context Server with consolidated tools
+2025-10-24 22:36:22 [INFO]: 🔧 Using MCPToolRegistry for dynamic tool management
+2025-10-24 22:36:22 [INFO]: 📁 Project path: /Users/rubannada/Projects/Demo/Agora
+2025-10-24 22:36:22 [INFO]: Starting integrated server in project-aware mode
+2025-10-24 22:36:22 [INFO]: Loaded project-specific .env file from /Users/rubannada/Projects/Demo/Agora/.codemender/.env
+2025-10-24 22:36:22 [INFO]: Initializing integrated MCP server...
+2025-10-24 22:36:22 [INFO]: Loaded 12 tools: search_semantic, search_pattern, get_code_element, analyze_structure, analyze_quality, analyze_impact, index_project, project_info, generate_report, find_refactoring, extract_endpoints, batch_analyze
+2025-10-24 22:36:22 [INFO]: MCP server initialization complete
+2025-10-24 22:36:22 [INFO]: ✅ MCP Context Server is running with 12 consolidated tools
+2025-10-24 22:36:22 [INFO]: 📊 All tools powered by native Rust module
+2025-10-24 22:36:47 [INFO]: Executing tool: index_project
+2025-10-24 22:36:47 [INFO]: Tool index_project result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 22:37:44 [INFO]: Executing tool: find_refactoring
+2025-10-24 22:37:44 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 23:04:13 [INFO]: Executing tool: find_refactoring
+2025-10-24 23:04:13 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 23:19:58 [INFO]: 🚀 Starting MCP Context Server with consolidated tools
+2025-10-24 23:19:58 [INFO]: 🔧 Using MCPToolRegistry for dynamic tool management
+2025-10-24 23:19:58 [INFO]: 📁 Project path: /Users/rubannada/Projects/Demo/Agora
+2025-10-24 23:19:58 [INFO]: Starting integrated server in project-aware mode
+2025-10-24 23:19:58 [INFO]: Loaded project-specific .env file from /Users/rubannada/Projects/Demo/Agora/.codemender/.env
+2025-10-24 23:19:58 [INFO]: Initializing integrated MCP server...
+2025-10-24 23:19:58 [INFO]: Loaded 12 tools: search_semantic, search_pattern, get_code_element, analyze_structure, analyze_quality, analyze_impact, index_project, project_info, generate_report, find_refactoring, extract_endpoints, batch_analyze
+2025-10-24 23:19:58 [INFO]: MCP server initialization complete
+2025-10-24 23:19:58 [INFO]: ✅ MCP Context Server is running with 12 consolidated tools
+2025-10-24 23:19:58 [INFO]: 📊 All tools powered by native Rust module
+2025-10-24 23:20:22 [INFO]: Executing tool: project_info
+2025-10-24 23:20:24 [INFO]: Tool project_info result: {"success":true,"hasData":true,"dataType":"object"}
+2025-10-24 23:20:54 [INFO]: Executing tool: find_refactoring
+2025-10-24 23:20:54 [INFO]: Tool find_refactoring result: {"success":true,"hasData":true,"dataType":"object"}
